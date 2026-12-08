@@ -91,15 +91,243 @@
 // Console.WriteLine($"Итого к оплате: {total}");
 
 // 10)
-Console.Write("Введите число a: ");
-int a = int.Parse(Console.ReadLine()!);
+// Console.Write("Введите число a: ");
+// int a = int.Parse(Console.ReadLine()!);
 
-Console.Write("Введите число b: ");
-int b = int.Parse(Console.ReadLine()!);
+// Console.Write("Введите число b: ");
+// int b = int.Parse(Console.ReadLine()!);
 
-int temp = a;
-a = b;
-b = temp;
+// int temp = a;
+// a = b;
+// b = temp;
 
-Console.WriteLine($"Теперь a = {a}, а b = {b}");
+// Console.WriteLine($"Теперь a = {a}, а b = {b}");
 
+// int max = int.MaxValue;
+// int min = int.MinValue;
+
+
+// day2
+
+// 1)
+// int max = 0;
+
+// while (true)
+// {
+//     int number = Convert.ToInt32(Console.ReadLine());
+
+//     if (number == 0)
+//     {
+//         break;
+//     }
+
+//     if (number > max)
+//     {
+//         max = number;
+//     }
+// }
+
+// Console.WriteLine(max);
+
+// 2)
+
+// double a = Convert.ToDouble(Console.ReadLine());
+// int n = Convert.ToInt32(Console.ReadLine());
+
+// double sum = 1;
+// double zarb = 1;
+
+// for (int i = 1; i <= n; i++)
+// {
+//     zarb *= a;
+//     sum += zarb;
+// }
+
+// Console.WriteLine(sum);
+
+// 3)
+
+// int sum = 0;
+// int kol = 0;
+
+// while (true)
+// {
+//     int number = Convert.ToInt32(Console.ReadLine());
+
+//     if (number == 0)
+//     {
+//         kol++;
+//         if (kol == 2)
+//         {
+//             break;
+//         }
+//     }
+//     else
+//     {
+//         kol = 0;
+//         sum += number;
+//     }
+// }
+
+// Console.WriteLine(sum);
+
+// 4)
+
+// int n = Convert.ToInt32(Console.ReadLine());
+// int[] arr = new int[n];
+// string answer = "NO";
+
+// for (int i = 0; i < arr.Length; i++)
+// {
+//     arr[i] = Convert.ToInt32(Console.ReadLine());
+
+//     if (i > 0)
+//     {
+//         if (arr[i] > 0 && arr[i - 1] > 0)
+//         {
+//             answer = "YES";
+//         }
+//         if (arr[i] < 0 && arr[i - 1] < 0)
+//         {
+//             answer = "YES";
+//         }
+//     }
+// }
+
+// Console.WriteLine(answer);
+
+// 5)
+
+// int n = Convert.ToInt32(Console.ReadLine());
+// int[] arr = new int[n];
+
+// for (int i = 0; i < arr.Length; i++)
+// {
+//     arr[i] = Convert.ToInt32(Console.ReadLine());
+// }
+
+// for (int i = 0; i < arr.Length; i++)
+// {
+//     int count = 0;
+
+//     for (int j = 0; j < arr.Length; j++)
+//     {
+//         if (arr[i] == arr[j])
+//         {
+//             count++;
+//         }
+//     }
+
+//     if (count > 1)
+//     {
+//         Console.Write(arr[i] + " ");
+//     }
+// }
+
+// 6)
+
+// int n = Convert.ToInt32(Console.ReadLine());
+// int[] arr = new int[n];
+
+// for (int i = 0; i < arr.Length; i++)
+// {
+//     arr[i] = Convert.ToInt32(Console.ReadLine());
+// }
+
+// int min = arr[0];
+
+// for (int i = 1; i < arr.Length; i++)
+// {
+//     if (arr[i] < min)
+//     {
+//         min = arr[i];
+//     }
+// }
+
+// Console.WriteLine(min);
+
+// 7)
+
+// int count = 0;
+// int sum = 0;
+
+// while (true)
+// {
+//     Console.WriteLine("Give a number:");
+//     int number = Convert.ToInt32(Console.ReadLine());
+
+//     if (number == 0)
+//     {
+//         break;
+//     }
+
+//     count++;
+//     sum += number;
+// }
+
+// Console.WriteLine("Sum of numbers: " + sum);
+// Console.WriteLine("Count of numbers: " + count);
+
+// 8)
+
+// string text = Console.ReadLine()!;
+
+// int sum = 0;
+// int product = 1;
+// string sumText = "";
+// string productText = "";
+
+// for (int i = 0; i < text.Length; i++)
+// {
+//     int digit = Convert.ToInt32(text[i].ToString());
+
+//     sum += digit;
+//     product *= digit;
+
+//     if (i > 0)
+//     {
+//         sumText += "+";
+//         productText += "*";
+//     }
+
+//     sumText += digit;
+//     productText += digit;
+// }
+
+// Console.WriteLine(sumText + "=" + sum);
+// Console.WriteLine(productText + "=" + product);
+
+// 9)
+// string text = Console.ReadLine()!;
+
+// for (int i = text.Length - 1; i >= 0; i--)
+// {
+//     Console.Write(text[i]);
+// }
+
+// 10)
+int n = Convert.ToInt32(Console.ReadLine());
+int[] arr = new int[n];
+
+for (int i = 0; i < arr.Length; i++)
+{
+    arr[i] = Convert.ToInt32(Console.ReadLine());
+}
+
+for (int i = 0; i < arr.Length; i++)
+{
+    int divisors = 0;
+
+    for (int j = 1; j <= arr[i]; j++)
+    {
+        if (arr[i] % j == 0)
+        {
+            divisors++;
+        }
+    }
+
+    if (divisors != 2)
+    {
+        Console.Write(arr[i] + " ");
+    }
+}
