@@ -306,28 +306,284 @@
 // }
 
 // 10)
-int n = Convert.ToInt32(Console.ReadLine());
-int[] arr = new int[n];
+// int n = Convert.ToInt32(Console.ReadLine());
+// int[] arr = new int[n];
 
-for (int i = 0; i < arr.Length; i++)
+// for (int i = 0; i < arr.Length; i++)
+// {
+//     arr[i] = Convert.ToInt32(Console.ReadLine());
+// }
+
+// for (int i = 0; i < arr.Length; i++)
+// {
+//     int divisors = 0;
+
+//     for (int j = 1; j <= arr[i]; j++)
+//     {
+//         if (arr[i] % j == 0)
+//         {
+//             divisors++;
+//         }
+//     }
+
+//     if (divisors != 2)
+//     {
+//         Console.Write(arr[i] + " ");
+//     }
+// }
+
+// ++++++++++++++++++++++++++++++
+// day 3
+
+// 1)
+// int n = Convert.ToInt32(Console.ReadLine());
+
+// int evenCount = 0;
+// int oddCount = 0;
+// int digitCount = 0;
+// int sumDigit = 0;
+
+// while (n > 0)
+// {
+//     int digit = n % 10;
+
+//     if (digit % 2 == 0)
+//     {
+//         evenCount++;
+//     }
+//     else
+//     {
+//         oddCount++;
+//     }
+
+//     digitCount++;
+//     sumDigit += digit;
+
+//     n = n / 10;
+// }
+
+// Console.WriteLine("Even:" + evenCount);
+// Console.WriteLine("Odd:" + oddCount);
+// Console.WriteLine("Digit:" + digitCount);
+// Console.WriteLine("Sum:" + sumDigit);
+
+// 2)
+
+// int a = Convert.ToInt32(Console.ReadLine());
+// int b = Convert.ToInt32(Console.ReadLine());
+
+// Console.WriteLine("Add:" + Add(a, b));
+// Console.WriteLine("Subtract:" + Subtract(a, b));
+// Console.WriteLine("Multiply:" + Multiply(a, b));
+// Console.WriteLine("Division:" + Division(a, b));
+
+// int Add(int a, int b)
+// {
+//     return a + b;
+// }
+
+// int Subtract(int a, int b)
+// {
+//     return a - b;
+// }
+
+// int Multiply(int a, int b)
+// {
+//     return a * b;
+// }
+
+// int Division(int a, int b)
+// {
+//     return a / b;
+// }
+
+// 3)
+
+// int n = Convert.ToInt32(Console.ReadLine());
+
+// int minDigit = MinDigit(n);
+// int maxDigit = MaxDigit(n);
+
+// Console.WriteLine(minDigit + " + " + maxDigit + " = " + (minDigit + maxDigit));
+
+// int MinDigit(int n)
+// {
+//     int min = 9;
+
+//     while (n > 0)
+//     {
+//         int digit = n % 10;
+//         if (digit < min)
+//         {
+//             min = digit;
+//         }
+//         n = n / 10;
+//     }
+
+//     return min;
+// }
+
+// int MaxDigit(int n)
+// {
+//     int max = 0;
+
+//     while (n > 0)
+//     {
+//         int digit = n % 10;
+//         if (digit > max)
+//         {
+//             max = digit;
+//         }
+//         n = n / 10;
+//     }
+
+//     return max;
+// }
+ 
+
+//  4)
+// int x = Convert.ToInt32(Console.ReadLine());
+// int y = Convert.ToInt32(Console.ReadLine());
+
+// Console.WriteLine(Pow(x, y));
+
+// int Pow(int x, int y)
+// {
+//     int result = 1;
+
+//     for (int i = 0; i < y; i++)
+//     {
+//         result *= x;
+//     }
+
+//     return result;
+// }
+
+// 5)
+// int x = Convert.ToInt32(Console.ReadLine());
+// int y = Convert.ToInt32(Console.ReadLine());
+
+// Swap(ref x, ref y);
+
+// Console.WriteLine("x = " + x);
+// Console.WriteLine("y = " + y);
+
+// void Swap(ref int a, ref int b)
+// {
+//     int temp = a;
+//     a = b;
+//     b = temp;
+// }
+
+// 6)
+
+// int x = Convert.ToInt32(Console.ReadLine());
+
+// Divisors(x);
+
+// int Divisors(int x)
+// {
+//     int count = 0;
+
+//     for (int i = 1; i <= x; i++)
+//     {
+//         if (x % i == 0)
+//         {
+//             Console.Write(i + " ");
+//             count++;
+//         }
+//     }
+
+//     return count;
+// }
+
+// 7)
+
+// int[] arr = new int[] { 1, 2, 3 };
+// int value = 5;
+
+// IncrementArrayElements(arr, ref value);
+
+// Console.Write("[" + arr[0]);
+// for (int i = 1; i < arr.Length; i++)
+// {
+//     Console.Write(", " + arr[i]);
+// }
+// Console.WriteLine("]");
+
+// void IncrementArrayElements(int[] arr, ref int value)
+// {
+//     for (int i = 0; i < arr.Length; i++)
+//     {
+//         arr[i] += value;
+//     }
+// }
+
+
+// 8)
+// int a = Convert.ToInt32(Console.ReadLine());
+// int b = Convert.ToInt32(Console.ReadLine());
+// int c = Convert.ToInt32(Console.ReadLine());
+// int d = Convert.ToInt32(Console.ReadLine());
+
+// Console.WriteLine(MinNumber(a, b, c, d));
+
+// int MinNumber(int a, int b, int c, int d)
+// {
+//     int min = a;
+
+//     if (b < min)
+//     {
+//         min = b;
+//     }
+
+//     if (c < min)
+//     {
+//         min = c;
+//     }
+
+//     if (d < min)
+//     {
+//         min = d;
+//     }
+
+//     return min;
+// }
+
+// 9)
+
+// int val1 = Convert.ToInt32(Console.ReadLine());
+// int val2 = Convert.ToInt32(Console.ReadLine());
+
+// Console.WriteLine(Min(val1, val2));
+
+// int Min(int val1, int val2)
+// {
+//     if (val1 < val2)
+//     {
+//         return val1;
+//     }
+//     else
+//     {
+//         return val2;
+//     }
+// }
+
+// 10)
+
+int val1 = Convert.ToInt32(Console.ReadLine());
+int val2 = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine(Max(val1, val2));
+
+int Max(int val1, int val2)
 {
-    arr[i] = Convert.ToInt32(Console.ReadLine());
-}
-
-for (int i = 0; i < arr.Length; i++)
-{
-    int divisors = 0;
-
-    for (int j = 1; j <= arr[i]; j++)
+    if (val1 > val2)
     {
-        if (arr[i] % j == 0)
-        {
-            divisors++;
-        }
+        return val1;
     }
-
-    if (divisors != 2)
+    else
     {
-        Console.Write(arr[i] + " ");
+        return val2;
     }
 }
