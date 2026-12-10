@@ -1,7 +1,112 @@
 ﻿
+//  Day 4)+++++++++++++++++++++
+
+// // 1)  1 2 3 4 5 6 7 8 9 10.++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// int n = Convert.ToInt32(Console.ReadLine());
+// natural(n); 
+
+// void natural(int n)
+// {
+//     for (int i = 1; i <= n; i++)
+//     {
+//         Console.Write(i + " ");
+//     }
+
+// }
+
+// 2) 10 9 8 7 6 5 4 3 2 1 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//  int n=Convert.ToInt32(Console.ReadLine());
+//  raqam (n);
+
+// void raqam (int n)
+// {
+//     for (int i = n; i >= 1; i--)
+//         Console.Write(i + " ");
+// }
+
+// 3)  10+9+8+7+6+54+3+2+1.   +++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// int n = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine(jam(n));
+
+// int jam(int n)
+
+// {
+//     if (n <= 0)
+//     {
+//         return 0;
+//     }
+//     return n + jam(n - 1);
+// }
+
+// 4)1234  1 2 3 4+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// int number = Convert.ToInt32(Console.ReadLine());
+
+// PrintDigits(number);
+
+// void PrintDigits(int n)
+// {
+//     if (n < 10)
+//     {
+//         Console.Write(n + " ");
+//         return;
+//     }
+
+//     PrintDigits(n / 10);
+//     Console.Write((n % 10) + " ");
+// }
 
 
+// 5)   1234     4+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+// int cnt = Count(1234);
+// Console.WriteLine(cnt);
 
+// int Count(int n)
+// {
+//     int cnt = 0;
+// for (int i = n; i > 0; i /= 10)
+//     {
+//         cnt++;
+
+//     }
+//     return cnt;
+
+// }
+
+
+// 6)1  20++++++++++++++++++++++++++++++++++++++++
+int a = Convert.ToInt32(Console.ReadLine());
+int b = Convert.ToInt32(Console.ReadLine());
+
+Console.WriteLine($"All even numbers from {a} to {b} are :");
+PrintEvenFor(a, b);
+Console.WriteLine();
+
+Console.WriteLine($"All odd numbers from {a} to {b} are :");
+PrintOddFor(a, b);
+
+void PrintEvenFor(int a, int b)
+{
+    for (int i = a; i <= b; i++)
+    {
+        if (i % 2 == 0)
+        {
+            Console.Write(i + " ");
+        }
+    }
+}
+
+void PrintOddFor(int a, int b)
+{
+    for (int i = a; i <= b; i++)
+    {
+        if (i % 2 != 0)
+        {
+            Console.Write(i + " ");
+        }
+    }
+}
 
 
 
@@ -439,7 +544,7 @@
 
 //     return max;
 // }
- 
+
 
 //  4)
 // int x = Convert.ToInt32(Console.ReadLine());
@@ -571,19 +676,81 @@
 
 // 10)
 
-int val1 = Convert.ToInt32(Console.ReadLine());
-int val2 = Convert.ToInt32(Console.ReadLine());
+// int val1 = Convert.ToInt32(Console.ReadLine());
+// int val2 = Convert.ToInt32(Console.ReadLine());
 
-Console.WriteLine(Max(val1, val2));
+// Console.WriteLine(Max(val1, val2));
 
-int Max(int val1, int val2)
-{
-    if (val1 > val2)
-    {
-        return val1;
-    }
-    else
-    {
-        return val2;
-    }
-}
+// int Max(int val1, int val2)
+// {
+//     if (val1 > val2)
+//     {
+//         return val1;
+//     }
+//     else
+//     {
+//         return val2;
+//     }
+// }
+// +++++++++++++++++
+// int number = Convert.ToInt32(Console.ReadLine());
+
+// int sum = SumOfDigits(number);
+// Console.WriteLine("Sum of digits: " + sum);
+
+
+// int SumOfDigits(int a)
+// {
+//     int sum = 0;
+
+//     for (int i=a; i > 0; i /= 10)
+//     {
+//         sum += a % 10;
+//         a /= 10;
+//     }
+
+//     return sum;
+// }
+
+//  факториал
+
+// int a = Convert.ToInt32(Console.ReadLine());
+// Console.WriteLine(Factorial(a));
+
+// int Factorial(int a)
+// {
+//     int sum = 1;
+
+//     for (int i = 1; i <= a; i++)
+//     {
+//         sum *= i;
+//     }
+
+//     return sum;
+// }
+
+// забег ++++++++++++++++++++++
+
+// int time1 = Convert.ToInt32(Console.ReadLine());
+// int time2 = Convert.ToInt32(Console.ReadLine());    
+// Console.WriteLine(IsFaster(time1, time2));
+
+
+// int IsFaster(int time1, int time2)
+// {
+//     if (time1 < time2)
+//     {
+//         return time1;
+//     }
+//     else
+//     {
+//         return time2;
+//     }
+// }   
+
+
+// температура +++++++++++++++++++++++
+
+
+
+
