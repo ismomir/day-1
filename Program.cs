@@ -1,4 +1,393 @@
 ﻿
+
+// 1) +++++++++++++++++++++++++++++++++++++++++++++++++
+// int EvenCount(int n)
+// {
+//     int count = 0;
+//     for (int i = n; i > 0; i /= 10)  //4 2
+//     {
+//         int digit = i % 10; //1204   4  0  2
+//         if (digit != 0 && digit % 2 == 0)  //
+//         {
+//             count++;  //4 2 
+//         }
+//     }
+//     return count;  // 2
+// }
+
+// int OddCount(int n)
+// {
+//     int count = 0;
+//     for (int i = n; i > 0; i /= 10) 
+//     {
+//         int digit = i % 10;
+//         if (digit % 2 != 0)
+//         {
+//             count++;
+//         }
+//     }
+//     return count;
+// }
+
+// int ZeroCount(int n)
+// {
+//     int count = 0;
+//     for (int i = n; i > 0; i /= 10)
+//     {
+//         if (i % 10 == 0)
+//         {
+//             count++;
+//         }
+//     }
+//     return count;
+// }
+
+// int DigitCount(int n)
+// {
+//     int count = 0;
+//     for (int i = n; i > 0; i /= 10)
+//     {
+//         count++;
+//     }
+//     return count;
+// }
+
+// int MinDigit(int n)
+// {
+//     int min = 9;
+//     for (int i = n; i > 0; i /= 10)
+//     {
+//         int digit = i % 10;
+//         if (digit < min)
+//         {
+//             min = digit;
+//         }
+//     }
+//     return min;
+// }
+
+// int MaxDigit(int n)
+// {
+//     int max = 0;
+//     for (int i = n; i > 0; i /= 10)
+//     {
+//         int digit = i % 10;
+//         if (digit > max)
+//         {
+//             max = digit;
+//         }
+//     }
+//     return max;
+// }
+
+// int SumDigit(int n)
+// {
+//     int sum = 0;
+//     for (int i = n; i > 0; i /= 10)
+//     {
+//         sum += i % 10;
+//     }
+//     return sum;
+// }
+
+// int n = Convert.ToInt32(Console.ReadLine());
+
+// Console.WriteLine($"Even : {EvenCount(n)}");
+// Console.WriteLine($"Odd : {OddCount(n)}");
+// Console.WriteLine($"Zeros : {ZeroCount(n)}");
+// Console.WriteLine($"Digits : {DigitCount(n)}");
+// Console.WriteLine($"Min : {MinDigit(n)}");
+// Console.WriteLine($"Max : {MaxDigit(n)}");
+// Console.WriteLine($"Sum of Digits: {SumDigit(n)}");
+
+
+// 2)++++++++++++++++++++++++++++++++++++++++++++
+
+// char CheckGrade(int grade)
+// {
+//     if (grade >= 90 && grade <= 100)
+//     {
+//         return 'A';
+//     }
+//     else if (grade >= 80 && grade <= 89)
+//     {
+//         return 'B';
+//     }
+//     else if (grade >= 70 && grade <= 79)
+//     {
+//         return 'C';
+//     }
+//     else if (grade >= 60 && grade <= 69)
+//     {
+//         return 'D';
+//     }
+//     else
+//     {
+//         return 'F';
+//     }
+// }
+
+// int grade = Convert.ToInt32(Console.ReadLine());
+// char result = CheckGrade(grade);
+// Console.WriteLine(result);
+
+
+//  3)+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+// int n = Convert.ToInt32(Console.ReadLine());
+
+// int positive = 0;
+// int negative = 0;
+// int zeros = 0;
+// int even = 0;
+// int odd = 0;
+
+// int first = Convert.ToInt32(Console.ReadLine());
+
+// int max = first;
+// int min = first;
+// int sum = 0;
+
+// // Обрабатываем первое число
+// if (first > 0) positive++;
+// else if (first < 0) negative++;
+// else zeros++;
+
+// if (first % 2 == 0) even++;
+// else odd++;
+
+// int tempFirst = first;
+// if (tempFirst < 0) tempFirst = -tempFirst;
+// for (int j = tempFirst; j > 0; j /= 10)
+// {
+//     sum += j % 10;
+// }
+
+// // Обрабатываем остальные N - 1 чисел
+// for (int i = 1; i < n; i++)
+// {
+//     int x = Convert.ToInt32(Console.ReadLine());
+
+//     if (x > 0)
+//     {
+//         positive++;
+//     }
+//     else if (x < 0)
+//     {
+//         negative++;
+//     }
+//     else
+//     {
+//         zeros++;
+//     }
+
+//     if (x % 2 == 0)
+//     {
+//         even++;
+//     }
+//     else
+//     {
+//         odd++;
+//     }
+
+//     if (x > max) max = x;
+//     if (x < min) min = x;
+
+//     int temp = x;
+//     if (temp < 0) temp = -temp;
+//     for (int j = temp; j > 0; j /= 10)
+//     {
+//         sum += j % 10;
+//     }
+// }
+
+// Console.WriteLine($"Negative = {negative}");
+// Console.WriteLine($"Positive = {positive}");
+// Console.WriteLine($"Zeros = {zeros}");
+// Console.WriteLine($"Even = {even}");
+// Console.WriteLine($"Odd = {odd}");
+// Console.WriteLine($"Max = {max}");
+// Console.WriteLine($"Min = {min}");
+// Console.WriteLine($"Sum of Digits = {sum}");
+
+
+// 4) ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+int n = Convert.ToInt32(Console.ReadLine());
+int[] a = new int[n];
+
+for (int i = 0; i < n; i++)
+{
+    a[i] = Convert.ToInt32(Console.ReadLine());
+}
+
+for (int i = 0; i < a.Length; i++)
+{
+    if (i % 2 == 0)
+    {
+        Console.Write(a[i] + " ");
+    }
+}
+
+// 5)+++++++++++++++++++++++++++++++++++++++
+
+int n = Convert.ToInt32(Console.ReadLine());
+int[] a = new int[n];
+
+for (int i = 0; i < n; i++)
+{
+    a[i] = Convert.ToInt32(Console.ReadLine());
+}
+
+int count = 0;
+
+for (int i = 1; i < a.Length; i++)
+{
+    if (a[i] > a[i - 1])
+    {
+        count++;
+    }
+}
+
+Console.WriteLine(count);
+// 6)+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+int n = Convert.ToInt32(Console.ReadLine());
+int[] a = new int[n];
+
+for (int i = 0; i < n; i++)
+{
+    a[i] = Convert.ToInt32(Console.ReadLine());
+}
+
+for (int i = 0; i < a.Length; i++)
+{
+    int count = 0;
+
+    for (int j = 0; j < a.Length; j++)
+    {
+        if (a[i] == a[j])
+        {
+            count++;
+        }
+    }
+
+    if (count > 1)
+    {
+        Console.Write(a[i] + " ");
+    }
+}
+
+// 7)++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+int x = Convert.ToInt32(Console.ReadLine());
+int y = Convert.ToInt32(Console.ReadLine());
+
+for (int i = x; i <= y; i++)
+{
+    Console.WriteLine("------------------------------------");
+    for (int j = 1; j <= 10; j++)
+    {
+        Console.WriteLine($"{i}x{j}= {i * j}");
+    }
+}
+Console.WriteLine("------------------------------------");
+
+// 8)++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Console.Write("The first number is: ");
+int a = Convert.ToInt32(Console.ReadLine());
+
+Console.Write("The operation is: ");
+string op = Console.ReadLine();
+
+Console.Write("The second number is: ");
+int b = Convert.ToInt32(Console.ReadLine());
+
+if (op == "+")
+{
+    Console.WriteLine($"{a} + {b} = {Sum(a, b)}");
+}
+else if (op == "-")
+{
+    Console.WriteLine($"{a} - {b} = {Subtract(a, b)}");
+}
+else if (op == "*")
+{
+    Console.WriteLine($"{a} * {b} = {Multiplication(a, b)}");
+}
+else if (op == "/")
+{
+    Console.WriteLine($"{a} / {b} = {Division(a, b)}");
+}
+
+int Sum(int x, int y)
+{
+    return x + y;
+}
+
+int Subtract(int x, int y)
+{
+    return x - y;
+}
+
+int Multiplication(int x, int y)
+{
+    return x * y;
+}
+
+int Division(int x, int y)
+{
+    return x / y;
+}
+
+// 9+++++++++++++++++++++++++++++++++++++++++
+Console.Write("Input the base value : ");
+int baseNum = Convert.ToInt32(Console.ReadLine());
+
+Console.Write("Input the exponent : ");
+int exp = Convert.ToInt32(Console.ReadLine());
+
+int result = Power(baseNum, exp);
+Console.WriteLine($"The value of {baseNum} to the power of {exp} is : {result}");
+
+int Power(int num, int exponent)
+{
+    if (exponent == 0)
+    {
+        return 1;
+    }
+    else
+    {
+        return num * Power(num, exponent - 1);
+    }
+}
+
+// 10+++++++++++++++++++++++++++++++++++++++++++++++++
+
+Console.Write("Input number of terms for the Fibonacci series : ");
+int n = Convert.ToInt32(Console.ReadLine());
+
+Console.Write($"The Fibonacci series of {n} terms is : ");
+for (int i = 0; i < n; i++)
+{
+    Console.Write(Fibonacci(i) + " ");
+}
+
+int Fibonacci(int num)
+{
+    if (num <= 1)
+    {
+        return num;
+    }
+    else
+    {
+        return Fibonacci(num - 1) + Fibonacci(num - 2);
+    }
+}
+
+
+
+
+
+
 //  Day 4)+++++++++++++++++++++
 
 // // 1)  1 2 3 4 5 6 7 8 9 10.++++++++++++++++++++++++++++++++++++++++++++++++++++++++
@@ -76,37 +465,37 @@
 
 
 // 6)1  20++++++++++++++++++++++++++++++++++++++++
-int a = Convert.ToInt32(Console.ReadLine());
-int b = Convert.ToInt32(Console.ReadLine());
+// int a = Convert.ToInt32(Console.ReadLine());
+// int b = Convert.ToInt32(Console.ReadLine());
 
-Console.WriteLine($"All even numbers from {a} to {b} are :");
-PrintEvenFor(a, b);
-Console.WriteLine();
+// Console.WriteLine($"All even numbers from {a} to {b} are :");
+// PrintEvenFor(a, b);
+// Console.WriteLine();
 
-Console.WriteLine($"All odd numbers from {a} to {b} are :");
-PrintOddFor(a, b);
+// Console.WriteLine($"All odd numbers from {a} to {b} are :");
+// PrintOddFor(a, b);
 
-void PrintEvenFor(int a, int b)
-{
-    for (int i = a; i <= b; i++)
-    {
-        if (i % 2 == 0)
-        {
-            Console.Write(i + " ");
-        }
-    }
-}
+// void PrintEvenFor(int a, int b)
+// {
+//     for (int i = a; i <= b; i++)
+//     {
+//         if (i % 2 == 0)
+//         {
+//             Console.Write(i + " ");
+//         }
+//     }
+// }
 
-void PrintOddFor(int a, int b)
-{
-    for (int i = a; i <= b; i++)
-    {
-        if (i % 2 != 0)
-        {
-            Console.Write(i + " ");
-        }
-    }
-}
+// void PrintOddFor(int a, int b)
+// {
+//     for (int i = a; i <= b; i++)
+//     {
+//         if (i % 2 != 0)
+//         {
+//             Console.Write(i + " ");
+//         }
+//     }
+// }
 
 
 
